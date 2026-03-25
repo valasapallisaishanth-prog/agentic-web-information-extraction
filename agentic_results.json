@@ -1,0 +1,144 @@
+[
+  {
+    "url": "page_1",
+    "ground_truth": {
+      "title": "Wireless Mouse",
+      "price": "₹799",
+      "description": "Ergonomic wireless mouse with USB receiver.",
+      "rating": "4.3",
+      "category": "Electronics"
+    },
+    "baseline": {
+      "title": "Wireless Mouse",
+      "price": "₹799",
+      "description": "Ergonomic wireless mouse with USB receiver.",
+      "rating": "4.3",
+      "category": "Electronics"
+    },
+    "fallback": null,
+    "final": {
+      "title": "Wireless Mouse",
+      "price": "₹799",
+      "description": "Ergonomic wireless mouse with USB receiver.",
+      "rating": "4.3",
+      "category": "Electronics"
+    },
+    "route": "baseline_agent"
+  },
+  {
+    "url": "page_2",
+    "ground_truth": {
+      "title": "Running Shoes",
+      "price": "₹1999",
+      "description": "Lightweight running shoes for daily training.",
+      "rating": "4.6",
+      "category": "Footwear"
+    },
+    "baseline": {
+      "title": "Running Shoes",
+      "price": "₹1999",
+      "description": "Lightweight running shoes for daily training.",
+      "rating": "4.6",
+      "category": "Footwear"
+    },
+    "fallback": null,
+    "final": {
+      "title": "Running Shoes",
+      "price": "₹1999",
+      "description": "Lightweight running shoes for daily training.",
+      "rating": "4.6",
+      "category": "Footwear"
+    },
+    "route": "baseline_agent"
+  },
+  {
+    "url": "page_3",
+    "ground_truth": {
+      "title": "Bluetooth Speaker",
+      "price": "₹1499",
+      "description": "Portable speaker with deep bass.",
+      "rating": "4.1",
+      "category": "Audio"
+    },
+    "baseline": {
+      "title": "Bluetooth Speaker",
+      "price": "₹1499",
+      "description": "Portable speaker with deep bass.",
+      "rating": "4.1",
+      "category": "Audio"
+    },
+    "fallback": null,
+    "final": {
+      "title": "Bluetooth Speaker",
+      "price": "₹1499",
+      "description": "Portable speaker with deep bass.",
+      "rating": "4.1",
+      "category": "Audio"
+    },
+    "route": "baseline_agent"
+  },
+  {
+    "url": "page_4",
+    "ground_truth": {
+      "title": "Smart Watch",
+      "price": "₹3499",
+      "description": "Fitness smartwatch with heart-rate monitor.",
+      "rating": "4.2",
+      "category": "Wearables"
+    },
+    "baseline": {
+      "title": null,
+      "price": null,
+      "description": null,
+      "rating": null,
+      "category": null
+    },
+    "fallback": {
+      "title": "Smart Watch",
+      "price": "₹3499",
+      "description": "Fitness smartwatch with heart-rate monitor.",
+      "rating": "4.2",
+      "category": "Wearables"
+    },
+    "final": {
+      "title": "Smart Watch",
+      "price": "₹3499",
+      "description": "Fitness smartwatch with heart-rate monitor.",
+      "rating": "4.2",
+      "category": "Wearables"
+    },
+    "route": "fallback_agent"
+  },
+  {
+    "url": "page_5",
+    "ground_truth": {
+      "title": "Laptop Backpack",
+      "price": "₹1299",
+      "description": "Water-resistant backpack for 15-inch laptops.",
+      "rating": "4.5",
+      "category": "Bags"
+    },
+    "baseline": {
+      "title": null,
+      "price": null,
+      "description": null,
+      "rating": null,
+      "category": null
+    },
+    "fallback": {
+      "title": "Laptop Backpack",
+      "price": "₹1299",
+      "description": "Water-resistant backpack for 15-inch laptops.",
+      "rating": "4.5",
+      "category": "Bags"
+    },
+    "final": {
+      "title": "Laptop Backpack",
+      "price": "₹1299",
+      "description": "Water-resistant backpack for 15-inch laptops.",
+      "rating": "4.5",
+      "category": "Bags"
+    },
+    "route": "fallback_agent"
+  }
+]

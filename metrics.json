@@ -1,0 +1,10 @@
+{
+  "field_metrics": {
+    "title": 1.0,
+    "price": 1.0,
+    "description": 1.0,
+    "rating": 1.0,
+    "category": 1.0
+  },
+  "overall_accuracy": 1.0
+}

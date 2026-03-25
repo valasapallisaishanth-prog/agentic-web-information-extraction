@@ -1,0 +1,53 @@
+[
+  {
+    "url": "page_1",
+    "prediction": {
+      "title": "Wireless Mouse",
+      "price": "₹799",
+      "description": "Ergonomic wireless mouse with USB receiver.",
+      "rating": "4.3",
+      "category": "Electronics"
+    },
+    "ground_truth": {
+      "title": "Wireless Mouse",
+      "price": "₹799",
+      "description": "Ergonomic wireless mouse with USB receiver.",
+      "rating": "4.3",
+      "category": "Electronics"
+    }
+  },
+  {
+    "url": "page_2",
+    "prediction": {
+      "title": "Running Shoes",
+      "price": "₹1999",
+      "description": "Lightweight running shoes for daily training.",
+      "rating": "4.6",
+      "category": "Footwear"
+    },
+    "ground_truth": {
+      "title": "Running Shoes",
+      "price": "₹1999",
+      "description": "Lightweight running shoes for daily training.",
+      "rating": "4.6",
+      "category": "Footwear"
+    }
+  },
+  {
+    "url": "page_3",
+    "prediction": {
+      "title": "Bluetooth Speaker",
+      "price": "₹1499",
+      "description": "Portable speaker with deep bass.",
+      "rating": "4.1",
+      "category": "Audio"
+    },
+    "ground_truth": {
+      "title": "Bluetooth Speaker",
+      "price": "₹1499",
+      "description": "Portable speaker with deep bass.",
+      "rating": "4.1",
+      "category": "Audio"
+    }
+  }
+]

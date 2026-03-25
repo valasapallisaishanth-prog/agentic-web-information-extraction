@@ -1,0 +1,18 @@
+{
+  "baseline_metrics": {
+    "title": 0.6,
+    "price": 0.6,
+    "description": 0.6,
+    "rating": 0.6,
+    "category": 0.6
+  },
+  "baseline_overall_accuracy": 0.6,
+  "agentic_metrics": {
+    "title": 1.0,
+    "price": 1.0,
+    "description": 1.0,
+    "rating": 1.0,
+    "category": 1.0
+  },
+  "agentic_overall_accuracy": 1.0
+}
